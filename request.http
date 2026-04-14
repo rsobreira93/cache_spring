@@ -1,0 +1,20 @@
+@baseUrl = http://localhost:8080
+
+#@name find all cities
+GET {{baseUrl}}/empresa
+Content-Type: application/json
+
+###
+#@name remove a cache
+POST {{baseUrl}}/cache?cacheName=empresas
+Content-Type: application/json
+
+###
+#@name update cache
+PUT {{baseUrl}}/cache
+Content-Type: application/json
+
+###
+#@name find all cities with cache
+GET {{baseUrl}}/ibge?state=RN
+Content-Type: application/json
